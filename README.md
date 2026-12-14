@@ -4,7 +4,7 @@
 **Researchers:** Islam Uddin (231-115-063) and Md Yousuf Bin Nazib (231-115-064)  
 **Institution:** Department of Computer Science and Engineering, Metropolitan University, Sylhet  
 **Supervisor:** Golam Mostofa Naeem  
-**Target:** January 2027
+
 
 ## Research status
 **Current stage (23 October 2026):** AG News 500-record exploratory LLM annotation pilot and retrospective reference-label evaluation completed.
